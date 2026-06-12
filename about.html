@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About Sinto B S - Mechanical Engineer with skills in SolidWorks, Python, Java, AutoCAD">
+  <title>About | Sinto B S</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+      background-color: #fefefe;
+      color: #1a1a2e;
+      line-height: 1.5;
+    }
+
+    .sticky-nav {
+      position: sticky;
+      top: 0;
+      background: #0f172a;
+      padding: 1rem 2rem;
+      z-index: 1000;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .nav-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 2rem;
+      list-style: none;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .nav-links a {
+      color: #f1f5f9;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 0.5rem 0.2rem;
+      border-bottom: 2px solid transparent;
+      transition: all 0.2s ease;
+    }
+
+    .nav-links a:hover, .nav-links a:focus {
+      border-bottom-color: #38bdf8;
+      color: #bae6fd;
+      outline: none;
+    }
+
+    .nav-links .active {
+      border-bottom-color: #facc15;
+      color: #fde047;
+    }
+
+    .skip-to-main {
+      position: absolute;
+      left: -9999px;
+      top: auto;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      background: #0f172a;
+      color: white;
+      text-decoration: none;
+      padding: 0.5rem;
+      border-radius: 4px;
+    }
+    .skip-to-main:focus {
+      left: 1rem;
+      top: 1rem;
+      width: auto;
+      height: auto;
+      overflow: visible;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem;
+    }
+
+    .back-to-top {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      background: #1e293b;
+      color: white;
+      padding: 0.75rem 1rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      transition: background 0.2s;
+      z-index: 1100;
+    }
+    .back-to-top:hover, .back-to-top:focus {
+      background: #f97316;
+      outline: 2px solid #facc15;
+    }
+
+    footer {
+      background: #e2e8f0;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 3rem;
+      font-size: 0.9rem;
+    }
+
+    .profile-about {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      align-items: flex-start;
+      margin-bottom: 2rem;
+    }
+    .profile-about img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+    .bio-text {
+      flex: 1;
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      list-style: none;
+      margin: 1rem 0;
+      padding: 0;
+    }
+    .skills-list li {
+      background: #1e293b;
+      color: white;
+      padding: 0.4rem 1rem;
+      border-radius: 40px;
+      font-size: 0.9rem;
+    }
+    .edu-list {
+      background: #f8fafc;
+      padding: 1rem 1.5rem;
+      border-radius: 1rem;
+      margin: 1rem 0;
+      list-style-position: inside;
+    }
+    h2 {
+      margin-top: 2rem;
+      margin-bottom: 1rem;
+      font-size: 1.8rem;
+    }
+    @media (max-width: 768px) {
+      .nav-links { gap: 1rem; }
+      .profile-about { flex-direction: column; align-items: center; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+<a href="#main-content" class="skip-to-main">Skip to main content</a>
+
+<header>
+  <nav class="sticky-nav">
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main-content">
+  <h1>About Me</h1>
+  <div class="profile-about">
+    <img src="https://picsum.photos/id/100/300/300" alt="Sinto B S profile photo">
+    <div class="bio-text">
+      <p>Hello! I'm <strong>Sinto B S</strong>, a Mechanical Engineer passionate about design, sustainable technology, and software integration in engineering. I enjoy building real-world solutions ranging from automobile systems to affordable refrigeration prototypes.</p>
+      <p>Currently exploring the intersection of mechanical design and front-end development. I love collaborating on interdisciplinary projects that make a tangible impact.</p>
+    </div>
+  </div>
+
+  <h2>Skills</h2>
+  <ul class="skills-list">
+    <li>SolidWorks</li>
+    <li>HTML/CSS</li>
+    <li>Python</li>
+    <li>Java</li>
+    <li>AutoCAD</li>
+  </ul>
+
+  <h2>Education</h2>
+  <ul class="edu-list">
+    <li><strong>B.Tech in Mechanical Engineering</strong> — [University Name], Graduated 2024</li>
+    <li>Certifications: CAD Professional, Python for Engineers</li>
+  </ul>
+</main>
+
+<footer>
+  <p>© 2026 Sinto B S — All Rights Reserved</p>
+</footer>
+
+<a href="#" class="back-to-top" aria-label="Back to top">↑ Top</a>
+</body>
+</html>

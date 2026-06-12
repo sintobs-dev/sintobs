@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projects by Sinto B S - Formula Imperial, Cool Project, CAD Automation">
+  <title>Projects | Sinto B S</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+      background-color: #fefefe;
+      color: #1a1a2e;
+      line-height: 1.5;
+    }
+
+    .sticky-nav {
+      position: sticky;
+      top: 0;
+      background: #0f172a;
+      padding: 1rem 2rem;
+      z-index: 1000;
+    }
+
+    .nav-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 2rem;
+      list-style: none;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .nav-links a {
+      color: #f1f5f9;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 0.5rem 0.2rem;
+      border-bottom: 2px solid transparent;
+      transition: all 0.2s ease;
+    }
+
+    .nav-links a:hover, .nav-links a:focus {
+      border-bottom-color: #38bdf8;
+      color: #bae6fd;
+      outline: none;
+    }
+
+    .nav-links .active {
+      border-bottom-color: #facc15;
+      color: #fde047;
+    }
+
+    .skip-to-main {
+      position: absolute;
+      left: -9999px;
+      top: auto;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      background: #0f172a;
+      color: white;
+      text-decoration: none;
+      padding: 0.5rem;
+    }
+    .skip-to-main:focus {
+      left: 1rem;
+      top: 1rem;
+      width: auto;
+      height: auto;
+      overflow: visible;
+    }
+
+    main {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem;
+    }
+
+    .back-to-top {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      background: #1e293b;
+      color: white;
+      padding: 0.75rem 1rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      transition: background 0.2s;
+      z-index: 1100;
+    }
+    .back-to-top:hover, .back-to-top:focus {
+      background: #f97316;
+      outline: 2px solid #facc15;
+    }
+
+    footer {
+      background: #e2e8f0;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 3rem;
+    }
+
+    .projects-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+      margin-top: 2rem;
+    }
+    .project-card {
+      background: white;
+      border-radius: 1.5rem;
+      padding: 1.5rem;
+      width: 320px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease, box-shadow 0.3s;
+      border: 1px solid #e2e8f0;
+    }
+    .project-card:hover {
+      transform: scale(1.02);
+      box-shadow: 0 20px 30px -12px rgba(0,0,0,0.2);
+    }
+    .project-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 1rem;
+    }
+    .project-card h3 {
+      margin: 1rem 0 0.5rem;
+      font-size: 1.4rem;
+    }
+    .tech-stack {
+      margin: 0.8rem 0;
+    }
+    .tech-stack span {
+      display: inline-block;
+      background: #e2e8f0;
+      padding: 0.2rem 0.8rem;
+      border-radius: 30px;
+      font-size: 0.75rem;
+      margin-right: 0.5rem;
+      margin-bottom: 0.5rem;
+    }
+    .cta-btn {
+      display: inline-block;
+      background: #0f172a;
+      color: white;
+      padding: 0.6rem 1.2rem;
+      border-radius: 40px;
+      text-decoration: none;
+      margin-top: 1rem;
+      transition: background 0.2s;
+      font-weight: 500;
+    }
+    .cta-btn:hover, .cta-btn:focus {
+      background: #f97316;
+      outline: 2px solid #facc15;
+    }
+    @media (max-width: 768px) {
+      .nav-links { gap: 1rem; }
+      .projects-grid { justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+<a href="#main-content" class="skip-to-main">Skip to main content</a>
+
+<header>
+  <nav class="sticky-nav">
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main-content">
+  <h1>My Projects</h1>
+  <div class="projects-grid">
+    <div class="project-card">
+      <img src="https://picsum.photos/id/219/400/280" alt="Formula Imperial race car team project">
+      <h3>Formula Imperial</h3>
+      <p>Student formula-style race car competition. Worked on chassis design, suspension geometry, and team coordination.</p>
+      <div class="tech-stack"><span>SolidWorks</span><span>Ansys</span><span>Vehicle Dynamics</span></div>
+      <a href="#" class="cta-btn">View case study →</a>
+    </div>
+    <div class="project-card">
+      <img src="https://picsum.photos/id/155/400/280" alt="ISHRAE cooling project prototype">
+      <h3>Cool Project (ISHRAE)</h3>
+      <p>Designed an affordable and energy-efficient refrigeration system for rural applications, reducing costs by 25%.</p>
+      <div class="tech-stack"><span>Thermodynamics</span><span>HVAC</span><span>Prototyping</span></div>
+      <a href="#" class="cta-btn">View case study →</a>
+    </div>
+    <div class="project-card">
+      <img src="https://picsum.photos/id/20/400/280" alt="CAD automation script preview">
+      <h3>CAD Automation Toolkit</h3>
+      <p>Python script integrated with AutoCAD to automate repetitive 2D drafting tasks, saving 10+ hours weekly.</p>
+      <div class="tech-stack"><span>Python</span><span>AutoCAD API</span><span>PyAutoCAD</span></div>
+      <a href="#" class="cta-btn">View case study →</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <p>© 2026 Sinto B S — Explore more projects on GitHub</p>
+</footer>
+
+<a href="#" class="back-to-top" aria-label="Back to top">↑ Top</a>
+</body>
+</html>

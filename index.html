@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Portfolio of Sinto B S - Mechanical Engineer skilled in SolidWorks, HTML/CSS, Python, Java, AutoCAD. Showcasing Formula Imperial and Cool Project.">
+  <title>Sinto B S | Mechanical Engineer Portfolio - Home</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: system-ui, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+      background-color: #fefefe;
+      color: #1a1a2e;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    /* sticky navigation */
+    .sticky-nav {
+      position: sticky;
+      top: 0;
+      background: #0f172a;
+      color: white;
+      padding: 1rem 2rem;
+      z-index: 1000;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .nav-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 2rem;
+      list-style: none;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .nav-links a {
+      color: #f1f5f9;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 0.5rem 0.2rem;
+      transition: all 0.2s ease;
+      border-bottom: 2px solid transparent;
+    }
+
+    .nav-links a:hover, .nav-links a:focus {
+      border-bottom-color: #38bdf8;
+      color: #bae6fd;
+      outline: none;
+    }
+
+    .nav-links .active {
+      border-bottom-color: #facc15;
+      color: #fde047;
+    }
+
+    /* skip link */
+    .skip-to-main {
+      position: absolute;
+      left: -9999px;
+      top: auto;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      background: #0f172a;
+      color: white;
+      text-decoration: none;
+      padding: 0.5rem;
+      border-radius: 4px;
+      z-index: 9999;
+    }
+    .skip-to-main:focus {
+      left: 1rem;
+      top: 1rem;
+      width: auto;
+      height: auto;
+      overflow: visible;
+    }
+
+    main {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem;
+    }
+
+    /* back to top fixed button */
+    .back-to-top {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      background: #1e293b;
+      color: white;
+      padding: 0.75rem 1rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      transition: background 0.2s, transform 0.2s;
+      z-index: 1100;
+    }
+    .back-to-top:hover, .back-to-top:focus {
+      background: #f97316;
+      outline: 2px solid #facc15;
+      transform: scale(1.02);
+    }
+
+    /* footer */
+    footer {
+      background: #e2e8f0;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 3rem;
+      font-size: 0.9rem;
+    }
+    footer a {
+      color: #0f172a;
+      text-decoration: none;
+      margin: 0 0.5rem;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    /* hero flex */
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 2.5rem;
+      min-height: 60vh;
+      background: linear-gradient(135deg, #eef2ff, #ffffff);
+      border-radius: 2rem;
+      padding: 2rem;
+      margin-bottom: 3rem;
+    }
+    .hero-content {
+      flex: 1;
+      min-width: 220px;
+    }
+    .hero-content h1 {
+      font-size: clamp(2rem, 6vw, 3.8rem);
+      font-weight: 800;
+    }
+    .hero-content p {
+      font-size: clamp(1rem, 4vw, 1.4rem);
+      color: #334155;
+      margin-top: 0.5rem;
+    }
+    .hero-img {
+      flex: 0 0 200px;
+      text-align: center;
+    }
+    .hero-img img {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 50%;
+      box-shadow: 0 20px 30px -12px rgba(0,0,0,0.2);
+      border: 4px solid white;
+    }
+
+    /* featured projects cards (flexbox) */
+    .featured-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+      margin-top: 1.5rem;
+    }
+    .card {
+      background: white;
+      border-radius: 1.5rem;
+      padding: 1.5rem;
+      width: 280px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+      transition: transform 0.25s ease, box-shadow 0.25s;
+      border: 1px solid #e2e8f0;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 30px -12px rgba(0,0,0,0.15);
+    }
+    .card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 1rem;
+    }
+    .card h3 {
+      margin: 1rem 0 0.5rem;
+    }
+    .tech-tag {
+      display: inline-block;
+      background: #e2e8f0;
+      padding: 0.2rem 0.8rem;
+      border-radius: 30px;
+      font-size: 0.75rem;
+      margin-right: 0.5rem;
+      margin-top: 0.5rem;
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        gap: 1rem;
+      }
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+      .featured-grid {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+<a href="#main-content" class="skip-to-main">Skip to main content</a>
+
+<header>
+  <nav class="sticky-nav">
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main-content">
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Sinto B S</h1>
+      <p>Mechanical Engineer | Design Enthusiast | Problem Solver</p>
+      <p style="font-size: 1rem; margin-top: 1rem;">SolidWorks · Python · Java · AutoCAD · HTML/CSS</p>
+    </div>
+    <div class="hero-img">
+      <img src="https://picsum.photos/id/100/300/300" alt="Portrait of Sinto B S, mechanical engineer">
+    </div>
+  </section>
+
+  <section>
+    <h2>Featured Projects</h2>
+    <div class="featured-grid">
+      <div class="card">
+        <img src="https://picsum.photos/id/219/400/250" alt="Formula student race car project">
+        <h3>Formula Imperial</h3>
+        <p>An automobile making competition for college students — designed chassis and powertrain integration.</p>
+        <span class="tech-tag">SolidWorks</span><span class="tech-tag">Vehicle Dynamics</span>
+      </div>
+      <div class="card">
+        <img src="https://picsum.photos/id/155/400/250" alt="Cooling system prototype">
+        <h3>Cool Project</h3>
+        <p>A competition conducted by ISHRAE for making an affordable refrigeration system.</p>
+        <span class="tech-tag">Thermal Analysis</span><span class="tech-tag">HVAC</span>
+      </div>
+      <div class="card">
+        <img src="https://picsum.photos/id/20/400/250" alt="CAD automation">
+        <h3>CAD Automation Tool</h3>
+        <p>Python script to automate parametric modeling in AutoCAD.</p>
+        <span class="tech-tag">Python</span><span class="tech-tag">AutoCAD</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 Sinto B S — Mechanical Engineer Portfolio</p>
+  <p><a href="#">Privacy</a> | <a href="#">Credits</a></p>
+</footer>
+
+<a href="#" class="back-to-top" aria-label="Back to top">↑ Top</a>
+</body>
+</html>
